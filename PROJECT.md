@@ -37,6 +37,8 @@ Predict the cell cycle phase of single Jurkat cells from label-free brightfield 
 - **No fluorescence input** (see §2).
 
 ## 6. Figure and table plan (Bioinformatics template, 6–8 pages)
+This was the plan. In the final paper Fig 4 (augmentation) became Table 3 only, UMAP/pseudotime became Fig 4 and Grad-CAM/masking became Fig 5; see the README for the final mapping.
+
 | Item | Content | RQ |
 |---|---|---|
 | Table 1 | Methods overview: model, input, pretrained, parameters, training time | Setup |
@@ -110,6 +112,7 @@ Not evaluated on test: tuning runs, Phase A runs, learning-curve runs, masked (`
 | 2026-11-07 | Masking in the main text, small (Fig 6b, trained-on-input rows only); evaluate-only rows and the darkfield investigation in the Supplementary (user) | 3 seeds in every row; keeps the main text short |
 | 2026-11-07 | Final test run once (commit 55b75e1, tag test-frozen); results frozen 2026-11-08 (user) | Code version in `results/test_code_commit.txt` (bd0fea6); outputs `results/test_results.csv`, `results/table_test_summary.md`; never re-run |
 | 2026-11-07 | Repo tidied for submission: real README with the paper-figure map; run-1 pilot figures and early data-check figures moved to `figures/archive/`; overnight reports/logs moved to `notes/overnight_runs/`. No code, results or `test-frozen` tag changed; nothing deleted (user) | Gaetan could not tell which figures belong in the paper |
+| 2026-12-14 | Repo cleaned for the Ufora submission: removed `notes/`, `figures/archive/`, `notebooks/` and `LEARN.md`; Table 2 moved to `results/table2_test.md`; README rewritten (data download, how to run, final paper figure numbers). File paths below that point to removed files are valid at tag `test-frozen`. No code logic, results or tag changed (user) | Submission as a zip; old files stay in Git history |
 
 ## 9. Observations
 | Date | Observation | Relevance |

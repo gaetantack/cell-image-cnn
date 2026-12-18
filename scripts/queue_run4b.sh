@@ -1,5 +1,5 @@
 #!/bin/bash
-# Run 4, follow-up queue (added after the suspicion check on background-only, see notes/overnight_log_4.md):
+# Run 4, follow-up queue (added after the suspicion check on background-only, see notes/overnight_runs/overnight_log_4.md at tag test-frozen):
 # SmallCNN trained on "background_only_disc" images (fixed central disc of radius MASK_DISC_RADIUS_PX + the cell
 # mask filled, so the hole no longer shows the cell size), seeds 0-2, tag n4_bgdisc, run-2 settings. VALIDATION.
 # Waits until scripts/queue_run4.sh has finished (one GPU job at a time). Same guards as queue_run4.sh.

@@ -44,8 +44,8 @@ def parse_args(argv=None):
     p.add_argument(TEST_FLAG, dest="test_ok", action="store_true", help="required for --split test (test day only)")
     args = p.parse_args(argv)
     if args.split == "test" and not args.test_ok:
-        p.error(f"refusing to evaluate the TEST split without {TEST_FLAG} (test day only, see "
-                "notes/test_day_checklist.md)")
+        p.error(f"refusing to evaluate the TEST split without {TEST_FLAG} (test day only; done once on "
+                "2026-11-07, tag test-frozen)")
     return args
 
 

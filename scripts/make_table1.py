@@ -1,6 +1,6 @@
 """Table 1 (methods overview): model, input, pretrained, parameters, training settings, epochs, training time
 (mean ± SD over the three final 4-class runs) and inference time per 1,000 cells (from scripts/final_test.py).
-Written to results/table1_methods.md and notes/paper_draft/table1_methods.md.
+Written to results/table1_methods.md.
 
 Default: the run-2 final runs (`--tag n2_final`, the paper result; updated in run 4). `--tag final` gives the
 run-1 version (pilot). The random forest is the same in both runs (run-1 rows).
@@ -70,5 +70,4 @@ lines.append("\nRandom forest: 500 trees; its size (number of nodes) is not comp
              "Best epoch is 0-based; seeds 0 · 1 · 2. The tuning budget was 12 configurations per model (val).")
 text = "\n".join(lines) + "\n"
 (config.RESULTS_DIR / "table1_methods.md").write_text(text)
-(config.ROOT / "notes" / "paper_draft" / "table1_methods.md").write_text(text)
 print(text)

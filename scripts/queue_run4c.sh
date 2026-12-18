@@ -1,5 +1,5 @@
 #!/bin/bash
-# Run 4, use of the idle GPU after queues 4 and 4b (decision logged in notes/overnight_log_4.md):
+# Run 4, use of the idle GPU after queues 4 and 4b (decision logged in notes/overnight_runs/overnight_log_4.md at tag test-frozen):
 #   1. resnet18_pretrained background_only      seeds 1, 2 (tag n4_bgonly; completes the seed-0 row to 3 seeds)
 #   2. resnet18_pretrained background_only_disc seed 0     (tag n4_bgdisc; single seed)
 # Run-2 settings, 4 classes, VALIDATION. Each run starts only if its worst case (40 min: ResNet18 measured up to
